@@ -298,6 +298,8 @@ def main():
                   {'src': 'icon-512.png', 'sizes': '512x512', 'type': 'image/png', 'purpose': 'any'},
                   {'src': 'icon-512.png', 'sizes': '512x512', 'type': 'image/png', 'purpose': 'maskable'}]},
         ensure_ascii=False, indent=2) + '\n')
+    open(os.path.join(OUT, 'manifest.webmanifest'), 'w', encoding='utf-8').write(
+        open(os.path.join(OUT, 'manifest.json'), encoding='utf-8').read())
     open(os.path.join(OUT, 'robots.txt'), 'w', encoding='utf-8').write(
         'User-agent: *\nAllow: /\n\nSitemap: https://seosan-info.github.io/daejeon-donggu/sitemap.xml\n')
     open(os.path.join(OUT, 'sw.js'), 'w', encoding='utf-8').write(

@@ -9,7 +9,7 @@ WIDTHS = (384, 390)
 PAGES = ['/guide/', '/guide/dong/', '/guide/dong/cheon-dong/', '/guide/dong/dae-dong/', '/guide/dong/daeseong-dong/', '/guide/dong/gao-dong/', '/guide/dong/gayang-dong/', '/guide/dong/hongdo-dong/', '/guide/dong/hyo-dong/', '/guide/dong/in-dong/', '/guide/dong/jayang-dong/', '/guide/dong/jeong-dong/', '/guide/dong/jung-dong/', '/guide/dong/nangwol-dong/', '/guide/dong/panam-dong/', '/guide/dong/samseong-dong/', '/guide/dong/seongnam-dong/', '/guide/dong/sinheung-dong/', '/guide/dong/won-dong/', '/guide/dong/yongjeon-dong/', '/guide/dong/yongun-dong/',
          '/guide/hospital/', '/guide/mart/', '/guide/sports/', '/guide/kids/', '/guide/trip/',
          '/guide/event/', '/guide/deal/', '/guide/bus/']
-ASSETS = ['/sitemap.xml', '/routes.json', '/robots.txt', '/manifest.json', '/sw.js', '/data-clinic.js',
+ASSETS = ['/sitemap.xml', '/routes.json', '/robots.txt', '/manifest.json', '/manifest.webmanifest', '/sw.js', '/data-clinic.js',
           '/banner.jpg', '/og.jpg', '/icon-192.png', '/icon-512.png', '/.nojekyll']
 
 def serve():

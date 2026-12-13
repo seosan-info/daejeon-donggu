@@ -83,6 +83,7 @@
   "/routes.json": 200,
   "/robots.txt": 200,
   "/manifest.json": 200,
+  "/manifest.webmanifest": 200,
   "/sw.js": 200,
   "/data-clinic.js": 200,
   "/banner.jpg": 200,
