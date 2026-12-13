@@ -1,0 +1,5 @@
+raw/banner.png
+hira/
+raw/*.err
+build/__pycache__/
+__pycache__/
