@@ -209,6 +209,8 @@ def main():
     tpl = tpl.replace('동구 — 버스·야간병원·아이랑 갈만한곳·축제·할인 한눈에',
                       '대전 동구 — 시내버스·야간병원·아이랑 갈만한곳·축제·할인 한눈에')
 
+    tpl = tpl.replace('<span class="mark">동구 생활정보</span>', '<span class="mark">대전 동구 생활정보</span>')
+
     # 동 선택 버튼 — 수록 건수 많은 동네부터 왼쪽에 놓는다
     from collections import Counter
     cnt = Counter()
