@@ -1,5 +1,8 @@
-raw/banner.png
+raw/
+build/
+verify-shots/
 hira/
-raw/*.err
-build/__pycache__/
 __pycache__/
+*.pyc
+index.template.html
+{build,data,raw,tools}/

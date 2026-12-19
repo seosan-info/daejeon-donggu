@@ -3,7 +3,7 @@
 대전광역시 동구(법정동 가양·용전·용운·가오·판암·자양·대동·성남·홍도·낭월·삼성·신흥·천·원·중·대성·정·인·효·세천·대별·구도·추·소제·하소·상소·신안·직·신상·삼정동) 생활정보를 한 장에 모은 정적 사이트입니다.
 `seosan-info` 공통 구조(9개 탭 · 2026-12-12 슬림 UI · 쿠팡 `intent://` 미사용 원본 링크)를 따릅니다.
 
-- 주소(개통 후): `https://seosan-info.github.io/daejeon-donggu/`
+- 주소: `https://seosan-info.github.io/daejeon-donggu/` (2026-12-19 `seosan-info/daejeon-donggu` 배포)
 - 상단 허브: `/daejeon/?me=1` (대전 통합생활정보)
 - 맨 위 노란 띠배너: `https://seosan-info.github.io/hotdeal/` (`data-hotdeal-topbar="1"`, 앱 모드에서는 `?app=1`)
 
@@ -58,3 +58,10 @@ python3 build/audit.py && python3 build/syntax_check.py
 - 병의원 지도 버튼은 카카오맵 장소 검색 링크(이름+동+대전)를 쓴다.
 - 위치 정렬 안내 줄(`#geobtn`/`#geomsg`)은 CSS로 숨기되 DOM에 남겨 차단 안내 문구와 위치 팝업이 계속 동작한다.
 - 상단 할인정보 링크는 쿠팡 파트너스 활동의 일환으로 수수료를 받을 수 있다.
+
+## 2MB 경량화 (2026-12-19)
+
+- `index.html` 인라인 `DATA`(약 1.7~2.2MB)를 `data/*.json` 7개(`places`·`kids`·`parks`·`events`·`deals`·`bus`·`meta`)로 나눠 외부화했습니다. 메인 스크립트는 async IIFE 로 감싸 시작 시 `loadSiteData()` 로 병렬 fetch 합니다(대전 통합 허브 2026-12-14 변환과 같은 구조).
+- `index.html` 2.1~2.6MB → 386~400KB. 배포 트리에서 2MB 초과 파일 0건.
+- 빌드 원본 `data/*.json`(kids_raw·shops·kakao_extra 등)은 `build/datasrc/`로 옮겼고, `build/`·`raw/`·`verify-shots/`·`hira/`·`index.template.html` 은 `.gitignore` 로 추적에서 제외했습니다.
+- 같은 날 06:00 정기 갱신 규칙대로 만료 할인·종료 축제를 정리하고(기준일 2026-12-19) `tools/gen_guide.py` 로 guide/·sitemap.xml 을 다시 만들었습니다. `tools/gen_guide.py` 는 `data/*.json` 을 읽도록 패치했습니다.
