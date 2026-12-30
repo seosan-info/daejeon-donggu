@@ -3,9 +3,9 @@
 대전광역시 동구(법정동 가양·용전·용운·가오·판암·자양·대동·성남·홍도·낭월·삼성·신흥·천·원·중·대성·정·인·효·세천·대별·구도·추·소제·하소·상소·신안·직·신상·삼정동) 생활정보를 한 장에 모은 정적 사이트입니다.
 `seosan-info` 공통 구조(9개 탭 · 2026-12-12 슬림 UI · 쿠팡 `intent://` 미사용 원본 링크)를 따릅니다.
 
-- 주소: `https://seosan-info.github.io/daejeon-donggu/` (2026-12-19 `seosan-info/daejeon-donggu` 배포)
+- 주소: `https://today-local.com/daejeon-donggu/` (2026-12-19 `seosan-info/daejeon-donggu` 배포)
 - 상단 허브: `/daejeon/?me=1` (대전 통합생활정보)
-- 맨 위 노란 띠배너: `https://seosan-info.github.io/hotdeal/` (`data-hotdeal-topbar="1"`, 앱 모드에서는 `?app=1`)
+- 맨 위 노란 띠배너: `https://today-local.com/hotdeal/` (`data-hotdeal-topbar="1"`, 앱 모드에서는 `?app=1`)
 
 ## 탭과 수록량 (2026-12-13 기준)
 
